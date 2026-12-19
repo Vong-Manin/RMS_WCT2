@@ -1,4 +1,3 @@
-
 <?php
 
 namespace App\Http\Controllers\Api;
@@ -259,7 +258,7 @@ class BookingController extends Controller
                 return Booking::create([
                     'booking_code' => $code,
 
-                    'user_id' => auth()->id(),
+                    // 'user_id' => auth()->id(),
 
                     'room_id' => $room->id,
 
